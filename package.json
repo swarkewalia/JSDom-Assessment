@@ -1,0 +1,24 @@
+{
+  "name": "airbnb_listings2",
+  "version": "1.0.0",
+  "description": "Enhanced AirBNB Listings Demo with AJAX loading",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 8000 -o",
+    "dev": "npx http-server -p 8000 -o",
+    "serve": "python3 -m http.server 8000",
+    "build": "echo 'No build process needed for static site'",
+    "lint": "eslint *.js",
+    "format": "prettier --write *.html *.css *.js",
+    "test": "echo 'No tests configured yet'"
+  },
+  "keywords": ["airbnb", "listings", "demo", "ajax", "javascript"],
+  "author": "Your Name",
+  "license": "ISC",
+  "devDependencies": {
+    "eslint": "^8.50.0",
+    "eslint-config-prettier": "^9.0.0",
+    "prettier": "^3.0.3",
+    "http-server": "^14.1.1"
+  }
+}
